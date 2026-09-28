@@ -1,0 +1,15 @@
+[Unit]
+Description=wallpaper control service
+After=network.target
+
+[Service]
+Type=simple
+User=wallpaper
+Group=wallpaper
+ExecStart=/usr/local/bin/wallpaperd -config /etc/wallpaper/config.toml
+Restart=on-failure
+RestartSec=2
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

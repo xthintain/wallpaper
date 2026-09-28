@@ -1,0 +1,14 @@
+services:
+  wallpaperd:
+    build:
+      context: .
+      dockerfile: deploy/Dockerfile
+    ports:
+      - "8080:8080"
+    volumes:
+      - wallpaper-data:/data
+      - ./deploy/config.toml:/etc/wallpaper/config.toml:ro
+    restart: unless-stopped
+
+volumes:
+  wallpaper-data:

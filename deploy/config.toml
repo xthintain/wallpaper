@@ -1,0 +1,13 @@
+listen = "0.0.0.0:8080"
+data_dir = "/data"
+timezone = "Asia/Shanghai"
+rate_limit_per_minute = 600
+allowed_origins = []
+
+[auth]
+# 仅用于本机 compose。生产环境换成自己的密钥。
+api_key = "dev-local-key"
+
+[log]
+level = "info"
+format = "json"

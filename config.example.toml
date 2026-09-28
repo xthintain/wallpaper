@@ -1,0 +1,16 @@
+# 本地开发用配置。复制为 config.toml 后再改 api_key。
+# 不要把带真实密钥的 config.toml 提交进仓库。
+
+listen = "127.0.0.1:8080"
+data_dir = "./data"
+timezone = "Asia/Shanghai"
+# 0 表示关闭限流。局域网调用建议保持正数。
+rate_limit_per_minute = 600
+allowed_origins = []
+
+[auth]
+api_key = "change-me-local"
+
+[log]
+level = "info"
+format = "json"

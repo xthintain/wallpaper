@@ -1,0 +1,22 @@
+{
+  "only": [
+    "go",
+    "toml",
+    "yml",
+    "yaml",
+    "md",
+    "sql",
+    "gitignore",
+    "example"
+  ],
+  "exclude": [
+    "bin",
+    "data",
+    ".git"
+  ],
+  "budgets": {},
+  "routing": {
+    "retrieval": {}
+  },
+  "drift": {}
+}
